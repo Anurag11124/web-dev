@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            BOX-SIZING: border-box;
+        }
+        .box{
+            background-color: rgb(177, 139, 139);
+            border-style: solid;
+            width: 400px;
+            height:100px;
+            padding:10px 20px 30px 20px;
+        }
+        span{
+            background-color: rgb(177, 139, 139);
+            border-style: solid;
+            width: 400px; /* no custom width and height for span tag */
+            height:100px;
+            display: inline-block; 
+            /* now it will behave as a block element and will take width and height */
+        }
+    </style>
+</head>
+<body>
+    <!-- <div>welcome to codehelp</div>
+
+    <div>welcome to codehelp2.0</div> -->
+    <div class="box">
+        welcome to codehelp
+    </div>
+
+    <span>welcome to codehelp2.0</span>
+    <span>welcome to codehelp2.0</span>
+    <span>welcome to codehelp2.0</span>
+    <span>welcome to codehelp2.0</span>
+</body>
+</html>

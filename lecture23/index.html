@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>animation</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        .container{
+            width: 100vw;
+            height: 100vh;
+            background-color: beige;
+            border:5px solid black;
+        }
+        .box1{
+            width: 350px;
+            height: 80px;
+            background-color: blue;
+            border-radius: 10px;
+            margin: 10px;
+            position: relative;
+            border:3px solid yellow;
+            animation-name: rightmovement;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            animation-delay: 1s;
+            /* animation-timing-function: cubic-bezier(0.445, 0.05, 0.55, 0.95); */
+             animation-fill-mode: forwards; 
+        }
+        @keyframes rightmovement {
+            from{
+                top:0;
+                left:0;
+            }
+
+            to{
+                top:0;
+                left:900px;
+            }
+        }
+        .box2{
+             width: 350px;
+            height: 80px;
+            background-color: blue;
+            border-radius: 10px;
+            margin: 10px;
+            position: relative;
+            border:3px solid yellow;
+             animation:5s ease-in 1s infinite alternate none running leftmovement;
+        }
+        @keyframes leftmovement {
+            from{
+                top:500px;
+                left:900px;
+            }
+
+            to{
+                top:500px;
+                left:0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box1">
+        <div class="box2"></div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            background-color: beige;
+            border:2px solid black;
+            height: 650px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .box{
+            --primary-color:brown;
+            --custom-width:530px;
+            background-color: aquamarine;
+            width: var(--custom-width);
+            height: var(--custom-width);
+            border:2px solid var(var(--primary-color));
+            margin:5px;
+            padding: 5px;
+            /* box-shadow: -10px 15px blue; */
+            /* box-shadow: 10px 15px 5px 20px brown; */
+            box-shadow:inset 20px 15px brown;
+        }
+        #head1{
+            text-shadow:  2px 3px 5px red ;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            <img src="poster1.jpeg" alt="poster image" width="400px" height="200px">
+            <h2 id="head1">welcome to codehelp</h2>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Unde vel saepe provident impedit necessitatibus blanditiis aliquam, quia deleniti earum neque. Cupiditate natus repellendus amet! Laudantium iste cum aperiam, expedita ad eaque! Dolore qui, repellendus laudantium repudiandae, nobis eveniet cum velit sapiente ipsam nemo reiciendis sint reprehenderit temporibus aut omnis quasi.
+
+            </p>
+        </div>
+    </div>
+</body>
+</html>

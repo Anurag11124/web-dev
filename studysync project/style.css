@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+:root {
+    --primary-color: #6366f1;
+    --accent-color: #3f83f8;
+    --text-color: #333333;
+    --link-color: #2563eb;
+    --background-color: #ffffff;
+    --light-gray: #f0f0f0;
+    --gray: #808080;
+    --dark-gray: #555;
+}
+*{
+    padding: 0;
+    margin: 0;
+    font-family:"inter","sans-serif";
+    text-decoration: none;
+}
+body{
+    height: 100vh;
+    text-align: center;
+    background-color: var(--background-color);
+    padding: 2rem;
+}
+.header-content{
+    max-width: 1000px;
+    margin:0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--text-color);
+    gap:0.6rem
+}
+.logoicon{
+    height:5.875rem;
+    width: 1.938rem;
+}
+.logotext{
+    font-size: 2rem;
+    font-weight: bold;
+}
+.nav{
+    display: none;
+    gap:1.5rem;
+
+}
+.navlink{
+    color:#718096;
+    font-size: 1.125rem;
+    font-weight: 600;
+    transform: color 0.1s;
+}
+.navlink:hover{
+    color:var(--link-color);
+}
+.contactbutton{
+    display: none;
+    border:none;
+    border-radius: 0.375rem;
+    background-color: var(--primary-color);
+    color: var(--background-color);
+    transform: all 0.1s;
+    padding: 0.5rem 1.75rem;
+    font-weight: 600;
+}
+.contactbutton:hover{
+    background-color:#2f32c1;
+}
+@media screen and (min-width:500px) {
+    .nav{
+        display: flex;
+    }
+}
+@media  screen and (min-width:500px) {
+    .contactbutton{
+        display: block;
+    }
+}
+.menubutton{
+    display: none;
+    border: none;
+    border-radius: 0.375rem;
+    font-size: 1rem;
+    padding:0.5rem 1.5rem;
+    font-weight: 600;
+}
+@media  screen and (max-width:500px) {
+    .menubutton{
+        display: block;
+    }
+    }
+.menuicon{
+    height: 1.5rem;
+    width: 1.5rem;
+}

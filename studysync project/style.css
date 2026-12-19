@@ -231,7 +231,7 @@ body{
     border: none;
     border-radius: 0.625rem;
     margin-top: 2rem ;
-    margin-bottom: 10rem;
+    margin-bottom: 2rem;
     padding: 1.8rem 2.5rem;
 }
 .companylogo{
@@ -256,5 +256,89 @@ body{
     .companytitle{
         font-size: 2.4rem;
         font-weight: bold;
+    }
+}
+.featurecontainer{
+    background-color: var(--light-gray);
+    padding: 2.5rem 0;
+    text-align: center;
+    padding-top:1rem;
+}
+.featurecontent{
+    max-width: 800px;
+    margin:0 auto;
+    padding:0 2rem;
+
+}
+.maininfo{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.maintitle{
+    font-size: 2.15rem;
+}
+.maindescription{
+    color: var(--gray);
+    font-size: 1rem;
+}
+.featurecard{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color:rgb(69, 69, 129);
+    padding: 2.5rem;
+    border-radius: 10px;
+}
+.featureinfo{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+}
+.featuretitle{
+    font-size: 1.3rem;
+}
+.featuregrid{
+    display: grid;
+    gap:2rem;
+    grid-template-columns: repeat(2,1fr);
+    padding: 1rem;
+}
+.iconconatiner{
+    background-color: var(--background-color);
+    height: 3rem;
+    width: 3rem;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.featuresvg{
+    height: 1.5rem;
+    width: 1.5rem;
+}
+.featurecard:nth-child(1){
+    background-color:#4a90e2;
+}
+.featurecard:nth-child(2){
+    background-color:#ff6289;
+}
+.featurecard:nth-child(3){
+    background-color:#fcbf58;
+}
+.featurecard:nth-child(4){
+    background-color:#44bfc3;
+}
+.featurecard:nth-child(5){
+    background-color:#77b05d;
+}
+.featurecard:nth-child(6){
+    background-color:#7d78b1;
+}
+@media screen and (max-width:500px){
+    .featuregrid{
+        grid-template-columns: repeat(1,1fr);
     }
 }

@@ -70,5 +70,6 @@ h1{
 
 }
 .circle-span{
-
+    position: relative;
+    z-index: 2;
 }
